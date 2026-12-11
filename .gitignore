@@ -1,6 +1,7 @@
 data/*
 !data/.gitkeep
-dist/
+dist/*
+!dist/Daybook-Windows-x64.zip
 .builddeps/
 node_modules/
 Daybook.exe
