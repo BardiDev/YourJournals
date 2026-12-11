@@ -1,0 +1,154 @@
+/* Market navigation and controls shared by Trades, Analytics, and Tools. */
+.trade-page, .tools-page { min-inline-size: 0; }
+.market-toolbar, .analysis-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-block-end: 18px;
+  padding: 9px;
+  background: var(--surface-sunken);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  min-inline-size: 0;
+}
+.analysis-filters { margin: 0; }
+.market-selector { margin-block-end: 14px; }
+.market-toolbar > .market-selector, .trade-page .tabs, .tools-page .tabs { margin: 0; }
+.market-toolbar .tabs { border-block-end: 0; min-inline-size: 0; flex-wrap: wrap; }
+.market-toolbar .tabs button { margin: 0; padding: 7px 12px; }
+.market-toolbar .tabs button.active { color: var(--copper2); }
+.market-selector button, :is(.record-kinds, .analysis-filters .chart-ranges, .analytics-page .chart-controls) button { min-block-size: 34px; }
+.market-selector, .record-kinds { max-inline-size: 100%; }
+.market-selector { overflow-x: auto; }
+.market-selector button, .record-kinds button { flex: 0 0 auto; white-space: nowrap; }
+.trade-page .page-head .actions { justify-content: flex-start; }
+.trade-page .page-head, .tools-page .page-head, .analytics-page .page-head { align-items: flex-start; }
+
+.trade-accounts { display: grid; gap: 10px; margin-block-end: 18px; }
+.trade-accounts .acct-strip { display: flex; flex-wrap: wrap; margin: 0; }
+.trade-accounts .acct-strip > div {
+  flex: 1 1 max(135px, 22%);
+  min-inline-size: 0;
+  background: var(--surface-raised);
+}
+.trade-accounts .acct-strip b { overflow-wrap: anywhere; }
+.trade-accounts .warning, .trade-summary, .trade-hist-summary { margin-block-end: 16px; }
+.trade-accounts .warning { margin: 0; }
+.trade-review { margin-block-start: 16px; }
+.trade-page .trade-table-card { padding: clamp(8px, 1vw, 14px); margin-block-start: 14px; }
+.trade-page .table-wrap:focus-visible, .analytics-page .analysis-scroll:focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: -2px;
+}
+.trade-page .record-table table { min-inline-size: 580px; }
+.trade-page .record-table.compact table { min-inline-size: min(320px, 100%); }
+.trade-page .record-table td { min-inline-size: 0; }
+.trade-page .record-table details { max-inline-size: 36ch; text-align: start; }
+.trade-page .record-table summary { cursor: pointer; min-block-size: 30px; align-content: center; }
+.trade-page .record-kinds { overflow-x: auto; margin-block: 4px 12px; }
+.trade-page .record-controls { margin-block-start: 12px; }
+.trade-page .record-controls output { color: var(--text-subtle); }
+[dir=rtl] .trade-page .record-controls button { transform: scaleX(-1); }
+.field-label { font-size: .82rem; color: var(--text-subtle); }
+.trade-page .spot-overview .table-wrap, .trade-page .spot-overview .empty { margin-block: 12px; }
+.trade-page .tf-row { gap: 10px; }
+.trade-page .tf-row .field { min-inline-size: min(100%, 138px); }
+.trade-page .tf-row .grow { min-inline-size: min(100%, 190px); }
+.trade-page .tf-adv { grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); }
+.trade-page .tf-chips > span:first-child { margin-inline-end: 4px; }
+.trade-page .tf-foot .legend { margin: 0; }
+.trade-page .tf-foot .legend .dot { width: 9px; height: 9px; margin-inline-end: 6px; }
+:is(.trade-page, #newPosForm) .chip-btn {
+  min-block-size: 32px;
+  border-radius: calc(var(--r) * .75);
+}
+
+.analytics-page { gap: 16px; }
+.analytics-page .page-head { margin: 0; }
+.analytics-page .analysis-header h2 { font-size: var(--page-title-size); font-weight: 650; }
+.analytics-page .analysis-header p { color: var(--text-subtle); }
+.analytics-page .analysis-kpis, .analytics-page .analysis-pair { gap: 12px; }
+.analytics-page .analysis-kpis > div { background: var(--surface-raised); border-color: var(--line); }
+.analytics-page .analysis-kpis small { color: var(--text-subtle); }
+.analytics-page .analysis-title {
+  padding-block-end: 12px;
+  border-block-end: 1px solid var(--line);
+}
+.analytics-page .chart-controls { justify-content: flex-start; }
+.analytics-page .chart-ranges button { border-radius: calc(var(--r) * .75); }
+.analytics-page .analysis-scroll { border: 1px solid var(--line); border-radius: var(--r); }
+.analytics-page .analysis-scroll + .btn { margin-block-start: 12px; }
+.analytics-page .analysis-table tbody th { background: transparent; }
+.analytics-page .analysis-table tbody tr:last-child th { border-block-end: 0; }
+
+.calculator-layout, .calculator-output { display: grid; gap: 16px; min-inline-size: 0; }
+.calculator-layout { margin-block-start: 16px; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; }
+.calculator-fields, .calculator-results { min-inline-size: 0; }
+.calculator-field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.calculator-results .card-head { margin-block-end: 8px; }
+.calculator-results .stat-row { border-block-end-style: solid; }
+.calculator-results .stat-row:last-child { border-block-end: 0; }
+.calculator-results .stat-row b { flex: 0 0 auto; }
+.calculator-results .empty { background: var(--surface-sunken); }
+.tools-page .checklist-intro { flex-wrap: wrap; margin-block-end: 12px; }
+.tools-page .checklist-intro p { margin: 0; }
+.tools-page #pretradeDraft, #tclForm { display: grid; gap: 12px; }
+:is(.tools-page, #newPosForm, #tradeForm) .check-card {
+  background: var(--surface-raised);
+  border-radius: var(--r);
+}
+:is(.tools-page, #newPosForm, #tradeForm) .check-card.answered { border-color: var(--copper-line); }
+.tools-page .check-card summary, #newPosForm details.form-section > summary {
+  color: var(--text2);
+  cursor: pointer;
+  padding-block: 5px;
+}
+.tools-page .check-card .stat-row { flex-wrap: wrap; }
+:is(.tools-page, .trade-page) .month-bars .bar-line {
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  column-gap: 12px;
+  row-gap: 3px;
+}
+:is(.tools-page, .trade-page) .month-bars .bar-note { grid-column: 2 / -1; }
+:is(.tools-page, .trade-page) .bar-fill { background: var(--sage); }
+:is(.tools-page, .trade-page) .bar-fill.neg { background: var(--coral); }
+
+#newPosForm .np-top { gap: 12px 24px; margin: 0; align-items: start; }
+#newPosForm .np-top > div { min-inline-size: 0; }
+#newPosForm .np-top .inline-note { margin-block-start: 6px; }
+#newPosForm .np-label { font: inherit; font-size: .86rem; font-weight: 500; letter-spacing: normal; color: var(--text2); }
+#newPosForm .np-grid { margin: 0; }
+#newPosForm .form-section, #tradeForm .form-section { background: var(--surface-raised); }
+#newPosForm .combo { grid-template-columns: auto minmax(0, 1fr); }
+#newPosForm .combo:has(button) { grid-template-columns: auto minmax(0, 1fr) auto; }
+#newPosForm .combo select { min-inline-size: 0; }
+#newPosForm .combo input, #newPosForm .np-grid input[type="number"] { direction: ltr; text-align: start; }
+#newPosForm .vision-picker { flex-wrap: wrap; }
+#newPosForm .side-toggle button { letter-spacing: normal; min-inline-size: 0; }
+#newPosForm .np-hint:empty, #newPosForm #npShots:empty { display: none; }
+#newPosForm .np-hint { margin: 0; }
+#newPosForm .np-top + .np-grid, #newPosForm details .np-context { margin-block-start: 12px; }
+#newPosForm .np-shots { margin-block-start: 6px; }
+#newPosForm .np-context { margin-block-start: 12px; }
+#newPosForm .modal-actions { justify-content: end; }
+
+@media (max-width: 820px) {
+  .calculator-layout { grid-template-columns: 1fr; }
+  .market-toolbar .tabs { max-inline-size: 100%; }
+  .trade-accounts .acct-strip > div { flex-basis: calc(50% - 1px); }
+  .trade-page .tf-row .field { min-inline-size: 0; flex: 1 1 138px; }
+  .trade-page .tf-row .grow { min-inline-size: 0; flex: 1 1 100%; }
+  #newPosForm .np-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #newPosForm .np-grid .span2 { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .market-toolbar > *, .analysis-filters > * { max-inline-size: 100%; }
+  .trade-page .tf-row .field:not(.grow) { min-inline-size: 0; }
+  .trade-page .tf-row .seg { flex-wrap: wrap; }
+  .trade-page .tf-adv { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trade-page .warning .split { flex-wrap: wrap; }
+  #newPosForm .np-grid { grid-template-columns: minmax(0,1fr); }
+  .calculator-field-grid { gap: 9px; }
+}

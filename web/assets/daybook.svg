@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Daybook</title>
+  <defs>
+    <linearGradient id="cover" x2="1" y2="1">
+      <stop stop-color="#303a3d"/>
+      <stop offset="1" stop-color="#171d20"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f4cba9"/>
+      <stop offset="1" stop-color="#d88f63"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#cover)" stroke="#4b5557" stroke-width="2"/>
+  <path d="M21 17.5h11.3a14.5 14.5 0 0 1 0 29H21a2.8 2.8 0 0 1-2.8-2.8V20.3a2.8 2.8 0 0 1 2.8-2.8Z"
+        fill="none" stroke="url(#copper)" stroke-width="4.6" stroke-linejoin="round"/>
+  <path d="M14.4 24h7.8m-7.8 8h7.8m-7.8 8h7.8" fill="none" stroke="#f1e0cf" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M31.5 18.5h6.2v11.2l-3.1-2.4-3.1 2.4z" fill="#edb78f"/>
+</svg>

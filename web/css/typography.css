@@ -1,0 +1,48 @@
+@font-face {
+  font-family: "Daybook Vazirmatn";
+  src: url("/fonts/Vazirmatn.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --font-system: "Segoe UI Variable Text","Segoe UI",Tahoma,"Daybook Vazirmatn",system-ui,sans-serif;
+  --font-vazir: "Daybook Vazirmatn",Tahoma,"Segoe UI",sans-serif;
+  --font-tahoma: Tahoma,"Daybook Vazirmatn",sans-serif;
+  --font-book: Georgia,"Daybook Vazirmatn",serif;
+  --font: var(--font-system);
+  --writing-font: var(--font-system);
+  --note-font: 1.13rem;
+}
+
+:root:lang(fa) {
+  --font: var(--font-vazir);
+  --writing-font: var(--font-vazir);
+  --font-book: "Traditional Arabic","Daybook Vazirmatn",Georgia,serif;
+}
+
+html[data-type=compact] { --note-font: 1rem; }
+html[data-type=big] { --note-font: 1.33rem; }
+
+.journal-paper .note-title,
+.journal-paper .note-sec h4,
+.journal-paper .md,
+#journalForm input[name=title],
+#journalForm textarea,
+#journalForm .rte-preview,
+.note-title-field input,
+.free-note-body textarea,
+.free-note-preview { font-family: var(--writing-font); }
+
+.journal-paper .md,
+#journalForm textarea,
+#journalForm .rte-preview,
+.free-note-body textarea,
+.free-note-preview { font-size: var(--note-font); }
+
+:lang(fa) .journal-paper h4, :lang(fa) .journal-date-caption { letter-spacing: normal; }
+.typography-fields { margin-block-end: 16px; }
+.typography-fields .font-preview { display: block; padding-block-start: 7px; font-family: var(--writing-font); font-size: var(--note-font); }
+.typography-fields input[hidden] { display: none; }
+

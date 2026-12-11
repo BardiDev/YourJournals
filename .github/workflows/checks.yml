@@ -1,0 +1,53 @@
+name: Check Daybook
+on: [push, pull_request]
+env:
+  PYTHONUTF8: '1'
+  PLAYWRIGHT_VERSION: '1.66.0'
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install desktop dependencies
+        run: python -m pip install -r requirements-desktop.txt
+      - run: python tests/test_api.py
+      - run: python tests/check_i18n.py
+      - run: python -m unittest discover -s tests -p test_calendar_import.py
+      - run: python tests/test_planning.py
+      - run: python tests/test_bitunix_history.py
+      - run: python tests/test_futures_sync.py
+      - run: python -m unittest discover -s tests -p test_spot.py
+      - run: python -m unittest discover -s tests -p test_access.py
+      - run: python tests/test_storage_status.py
+      - run: python -m unittest discover -s tests -p test_notes.py
+      - run: node --test tests/analytics.test.mjs tests/day-trades.test.mjs
+      - run: node tests/test_backup_crypto.mjs
+      - name: Install Playwright and Chromium
+        run: |
+          python -m pip install "playwright==${{ env.PLAYWRIGHT_VERSION }}"
+          npm install --no-save --package-lock=false "playwright@${{ env.PLAYWRIGHT_VERSION }}"
+          python -m playwright install chromium
+      - run: python tests/test_ui.py
+      - run: node tests/workspace_ui.cjs
+      - run: node tests/analytics_ui.cjs
+      - run: python windows/package_source.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Daybook-GitHub-source
+          path: dist/Daybook-GitHub-source.zip
+          if-no-files-found: error
+      - run: python windows/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Daybook-Windows-x64
+          path: dist/Daybook-Windows-x64.zip
+          if-no-files-found: error
+

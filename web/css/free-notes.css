@@ -1,0 +1,96 @@
+.journal-tabs {
+  display: inline-flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-block-end: var(--space-4);
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--surface-sunken);
+}
+
+.journal-tabs .btn {
+  min-height: 36px;
+  padding: 5px 14px;
+  border-color: transparent;
+  background: transparent;
+  color: var(--text-subtle);
+}
+
+.journal-tabs .btn:hover { color: var(--text); background: var(--surface-raised); }
+.journal-tabs .btn[aria-current=page] { border-color: var(--line2); color: var(--text); background: var(--surface-raised); }
+
+.free-notes { container-type: inline-size; }
+.free-notes .page-head .primary { min-height: 42px; }
+.free-notes .page-head .primary span { font-size: 19px; line-height: 1; }
+
+.notes-layout {
+  display: grid;
+  grid-template-columns: clamp(190px, 27%, 290px) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-4);
+}
+
+.note-library, .note-workspace { background: var(--panel); }
+.note-library { position: sticky; inset-block-start: 12px; padding: clamp(12px, 2cqi, 20px); }
+.note-library h3 { margin: 0 0 12px; font-size: 15px; font-weight: 650; }
+
+.notes-list {
+  display: grid;
+  gap: 4px;
+  margin-block-start: 10px;
+  max-block-size: 55vh;
+  overflow: auto;
+}
+
+.notes-list button {
+  min-height: 38px;
+  padding: 7px 10px;
+  background: transparent;
+  border: 1px solid transparent;
+  text-align: start;
+  border-radius: var(--r);
+  overflow-wrap: anywhere;
+}
+
+.notes-list button:hover { border-color: var(--line); background: var(--surface-sunken); }
+.notes-list [aria-current] { border-color: var(--copper-line); color: var(--text); background: var(--surface-raised); }
+.notes-list button:focus-visible { outline-offset: -2px; }
+.notes-list-empty { margin: 4px 0; color: var(--text-subtle); font-size: 13px; }
+
+.note-workspace { padding: var(--card-pad); }
+.note-workspace > * { inline-size: 100%; max-inline-size: var(--reading-width); margin-inline: auto; }
+.note-workspace-empty { display: grid; align-content: center; min-block-size: 210px; }
+.note-workspace-empty .empty { border: 0; }
+.note-title-field { gap: 2px; }
+.note-title-field span { color: var(--text-subtle); font-size: 12px; }
+.note-title-field input { border: 0; border-block-end: 1px solid var(--line2); border-radius: 0; padding: 5px 0 8px; background: transparent; font-size: clamp(20px, 2.8vw, 32px); }
+.note-title-field input:focus { box-shadow: none; border-block-end-color: var(--copper); }
+.note-editor-toolbar { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; margin-block: 14px; }
+.note-editor-toolbar .btn, .note-editor-toolbar .seg button { min-height: 36px; }
+.note-editor-toolbar #noteSaveStatus { margin-inline-start: auto; }
+.free-note-body { display: grid; gap: 4px; }
+.free-note-body textarea, .free-note-preview {
+  min-block-size: clamp(260px, 42vh, 480px);
+  padding: clamp(12px, 2cqi, 20px);
+  background: var(--surface-sunken);
+  line-height: 1.95;
+}
+.free-note-preview { border: 1px solid var(--line); border-radius: var(--r); overflow-wrap: anywhere; }
+.free-note-preview > :first-child { margin-block-start: 0; }
+.free-note-preview > :last-child { margin-block-end: 0; }
+.free-note-preview pre { background: var(--surface-raised); overflow: auto; padding: 12px; direction: ltr; text-align: left; }
+.free-note-preview pre code { background: transparent; padding: 0; }
+.wiki-link { border: 0; background: transparent; padding: 0; text-decoration: underline; text-underline-offset: .2em; color: var(--copper2); }
+.wiki-missing { border-block-end: 1px dashed var(--dim); color: var(--muted); }
+.notes-backlinks, .note-bottom { border-block-start: 1px solid var(--line); padding-block-start: 14px; margin-block-start: 14px; }
+.notes-backlinks h3 { font-size: 14px; margin: 0 0 8px; }
+@container (max-width: 620px) {
+  .notes-layout { grid-template-columns: minmax(0, 1fr); }
+  .note-library { position: static; }
+  .notes-list { max-block-size: 140px; }
+}
+
+@container (max-width: 365px) {
+  .note-editor-toolbar #noteSaveStatus { flex: 1; text-align: end; }
+}

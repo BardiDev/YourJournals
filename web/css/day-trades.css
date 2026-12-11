@@ -1,0 +1,21 @@
+.day-trades { background: var(--panel); }
+.day-trades > .actions { margin-block-start: 12px; }
+.day-trade-intro { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 16px; margin-block-end: 10px; }
+.day-trade-intro h4 { margin: 0; font-size: 14px; font-weight: 650; }
+.day-trades-net { margin: 0; color: var(--muted); font-size: 12px; }
+.day-trades-net small { display: block; }
+.day-trade-states { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+.day-trade-state { background: var(--surface-sunken); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; min-width: 0; }
+.day-trade-state-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.day-trade-state-heading h5 { margin: 0; color: var(--text-subtle); font-weight: 600; font-size: 13px; }
+.day-trade-state-leader { font-size: 16px; font-weight: 650; color: var(--text); overflow-wrap: anywhere; margin: 8px 0 10px; }
+.day-trade-state-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+.day-trade-state-list li { display: grid; align-items: center; gap: 10px; grid-template-columns: minmax(0, 1fr) minmax(24px, 30%) 3ch; color: var(--text2); }
+.day-trade-state-list span { overflow-wrap: anywhere; }
+.day-trade-state meter { display: block; inline-size: 100%; }
+.day-trade-state meter::-webkit-meter-bar { background: var(--panel3); border-color: var(--line); }
+.day-trade-state meter::-webkit-meter-optimum-value { background: var(--sage); }
+.day-trade-state .tiny { margin: 10px 0 0; }
+.position-mindset { margin-block: 4px; }
+.day-trades-records { margin-block-start: 14px; }
+.day-trades-records summary { cursor: pointer; color: var(--text-subtle); padding-block: 8px; }

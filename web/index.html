@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#181c1e">
+<title>Daybook</title>
+<link rel="icon" type="image/svg+xml" href="/assets/daybook.svg">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/shell.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/features.css">
+<link rel="stylesheet" href="/css/planning.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/analytics.css">
+<link rel="stylesheet" href="/css/workspace.css">
+<link rel="stylesheet" href="/css/calendar-v81.css">
+<link rel="stylesheet" href="/css/journal-v81.css">
+<link rel="stylesheet" href="/css/day-trades.css">
+<link rel="stylesheet" href="/css/free-notes.css">
+<link rel="stylesheet" href="/css/typography.css">
+<link rel="stylesheet" href="/css/market-ui.css">
+</head>
+<body>
+<div class="app">
+ <aside class="sidebar" id="workspaceNav">
+  <div class="brand"><div class="brand-mark" id="brandMark" data-mode="book" aria-hidden="true"><img src="/assets/daybook.svg" width="42" height="42" alt=""></div><div class="brand-copy"><div class="brand-title" id="brandTitle" dir="auto">Daybook</div><div class="brand-sub" id="brandSub"></div></div></div>
+  <div><nav class="nav" id="sideNav"></nav></div>
+  <div class="side-foot"><strong id="sideName"></strong><span id="sideFootNote"></span><div class="local-pill" id="sideLocal">LOCAL DATABASE</div></div>
+ </aside>
+ <main>
+  <header class="topbar"><div class="top-heading"><button id="sidebarToggle" class="icon-btn" type="button" aria-controls="workspaceNav" data-action="toggle-sidebar">☰</button><div><h1 id="topTitle" tabindex="-1"></h1></div></div><div class="top-actions"><button class="find-trigger" id="findBtn" type="button" data-action="find-pages" aria-keyshortcuts="Control+k Meta+k"><span aria-hidden="true">⌕</span><span id="findLabel"></span><kbd aria-hidden="true">Ctrl K</kbd></button><button class="sync-pill" id="syncPill" data-action="sync-quick" type="button"><i></i><span id="syncText">Bitunix</span></button><button class="clock-link" type="button" data-page="time"><time id="headerClock"></time></button><span class="top-date" id="topDate"></span><button class="icon-btn" id="eyeBtn" data-action="toggle-eye" type="button"></button><button class="icon-btn lang-btn" id="langBtn" data-action="toggle-lang" type="button"></button><button class="avatar" id="avatar" type="button" data-action="security-open">B</button></div></header>
+  <div id="view"></div>
+ </main>
+</div>
+<nav class="mobile-nav" id="mobileNav"></nav>
+<aside id="alarmBanner" class="alarm-banner" role="status" hidden></aside>
+<div id="modalRoot"></div><div class="toast" id="toast" role="status"></div>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

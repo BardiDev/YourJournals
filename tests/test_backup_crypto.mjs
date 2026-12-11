@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import { encryptBackup, decryptBackup } from '../web/js/features/settings/backupCrypto.js';
+
+const content = {journals:[{title:'نوشتار خصوصی', body:'a'.repeat(120000)}], trades:[], settings:{}};
+const passphrase = 'a unique test passphrase';
+const first = await encryptBackup(content, passphrase);
+const second = await encryptBackup(content, passphrase);
+assert.notEqual(first.salt, second.salt);
+assert.notEqual(first.iv, second.iv);
+assert.notEqual(first.ciphertext, second.ciphertext);
+assert(!JSON.stringify(first).includes(content.journals[0].title));
+assert.deepEqual(await decryptBackup(JSON.parse(JSON.stringify(first)), passphrase), content);
+await assert.rejects(() => decryptBackup(first, 'wrong passphrase'));
+const modified = Buffer.from(first.ciphertext, 'base64');
+modified[0] ^= 1;
+await assert.rejects(() => decryptBackup({...first, ciphertext:modified.toString('base64')}, passphrase));
+await assert.rejects(() => decryptBackup({...first, iv:second.iv}, passphrase));
+await assert.rejects(() => decryptBackup({...first, iterations:1}, passphrase));
+await assert.rejects(() => decryptBackup({...first, version:2}, passphrase));
+console.log('PASS encrypted backup round-trip, unique salt/IV, Unicode, wrong password, corrupted ciphertext, and altered parameters');
