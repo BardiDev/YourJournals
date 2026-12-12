@@ -1,8 +1,20 @@
 # دفتر روزانهٔ Daybook Local
 
-[English](README.md) · **نسخهٔ ۸٫۳** · دفتر روزانه، برنامه‌ریزی کارها و ژورنال معاملاتی روی کامپیوتر شخصی.
+[English](README.md) · [**نسخهٔ ۰٫۸٫۳**](https://github.com/BardiDev/YourJournals/releases/tag/v0.8.3) · دفتر روزانه، برنامه‌ریزی کارها و ژورنال معاملاتی روی کامپیوتر شخصی.
 
 دربارهٔ روزت بنویس، برای فردا برنامه بریز و بعد ببین چه اتفاقی افتاده است. نوشته‌ها، کارها و معاملات در یک پایگاه دادهٔ SQLite روی دستگاه خودت ذخیره می‌شوند. برنامه رابط فارسی و انگلیسی، چیدمان راست‌به‌چپ و نمایش تاریخ شمسی و میلادی دارد.
+
+## دانلود
+
+[![دانلود برای ویندوز](https://img.shields.io/badge/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%B4-Windows_x64-orange?style=for-the-badge&logo=windows11)](https://github.com/BardiDev/YourJournals/releases/download/v0.8.3/Daybook-Windows-x64.zip)
+
+آخرین بستهٔ آماده را از [بخش releaseها](https://github.com/BardiDev/YourJournals/releases) بگیر — بدون نصب‌کننده و بدون نیاز به پایتون روی دستگاه:
+
+| نسخه | پلتفرم | فایل | حجم |
+| --- | --- | --- | --- |
+| ۰٫۸٫۳ | ویندوز ۶۴ بیتی · قابل حمل، با پایتون همراه | [Daybook-Windows-x64.zip](https://github.com/BardiDev/YourJournals/releases/download/v0.8.3/Daybook-Windows-x64.zip) | ۱۵٫۲ مگابایت |
+
+می‌خواهی از کد منبع اجرا کنی یا خودت بسازی؟ بخش «اجرای کد منبع» را ببین.
 
 ## اجرای ویندوز
 

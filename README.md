@@ -1,8 +1,20 @@
 # Daybook Local
 
-[فارسی](README_FA.md) · **Version 0.8.3** · Personal journal, task board and trading review in one local workspace.
+[فارسی](README_FA.md) · [**Version 0.8.3**](https://github.com/BardiDev/YourJournals/releases/tag/v0.8.3) · Personal journal, task board and trading review in one local workspace.
 
 Write about a day, plan tomorrow and review what actually happened. Daybook keeps the journal, tasks and trade ledger in SQLite on your computer. The interface supports Persian and English, right-to-left layout, and Persian or Gregorian calendar display.
+
+## Download
+
+[![Download for Windows](https://img.shields.io/badge/Download-Windows_x64-orange?style=for-the-badge&logo=windows11)](https://github.com/BardiDev/YourJournals/releases/download/v0.8.3/Daybook-Windows-x64.zip)
+
+Get the latest packaged build from [releases](https://github.com/BardiDev/YourJournals/releases) — no installer and no Python needed on your machine:
+
+| Version | Platform | File | Size |
+| --- | --- | --- | --- |
+| 0.8.3 | Windows x64 · portable, includes Python | [Daybook-Windows-x64.zip](https://github.com/BardiDev/YourJournals/releases/download/v0.8.3/Daybook-Windows-x64.zip) | 15.2 MB |
+
+Prefer to run from source or build it yourself? See [Run from source](#run-from-source).
 
 ## Run on Windows
 
