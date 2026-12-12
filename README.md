@@ -20,7 +20,7 @@ python -m daybook
 
 Open [the local app](http://127.0.0.1:8765). On Windows, `run.bat` also starts the app. On macOS or Linux, use `./run.sh` or the command above. After installing those dependencies, build the Windows portable package with `python windows/build.py` with 64-bit CPython on Windows and the .NET Framework 4.x C# compiler. The zip is written to `dist/`. The builder also places a launcher at the source root that opens the existing workspace.
 
-![Workspace with synthetic demonstration data](docs/images/workspace-demo.png)
+![Daybook workspace dashboard](docs/images/dashboard.png)
 
 [Analytics preview](docs/images/analytics-demo.png) · [Calendar preview](docs/images/calendar-demo.png) · [Persian journal in reading mode](docs/images/journal-demo.png)
 

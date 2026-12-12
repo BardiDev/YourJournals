@@ -20,7 +20,7 @@ python -m daybook
 
 [برنامهٔ محلی](http://127.0.0.1:8765) را باز کن. `run.bat` برای ویندوز و `./run.sh` برای لینوکس و مک نیز در دسترس‌اند. برای ساخت بستهٔ ویندوز، با پایتون ۶۴ بیتی و کامپایلر C# همراه .NET Framework 4.x دستور `python windows/build.py` را اجرا کن. فایل فشرده داخل `dist/` و اجراکنندهٔ همین فضای کاری در ریشهٔ پروژه ساخته می‌شود.
 
-![نمونهٔ فضای کار با داده‌های ساختگی](docs/images/workspace-demo.png)
+![داشبورد فضای کار دی‌بوک](docs/images/dashboard.png)
 
 [پیش‌نمایش تحلیل](docs/images/analytics-demo.png) · [پیش‌نمایش تقویم](docs/images/calendar-demo.png) · [دفتر فارسی در حالت مطالعه](docs/images/journal-demo.png)
 
