@@ -1,6 +1,6 @@
 # Daybook Local
 
-[فارسی](README_FA.md) · **Version 8.3** · Personal journal, task board and trading review in one local workspace.
+[فارسی](README_FA.md) · **Version 0.8.3** · Personal journal, task board and trading review in one local workspace.
 
 Write about a day, plan tomorrow and review what actually happened. Daybook keeps the journal, tasks and trade ledger in SQLite on your computer. The interface supports Persian and English, right-to-left layout, and Persian or Gregorian calendar display.
 

@@ -2,7 +2,7 @@
 import os
 from pathlib import Path
 
-APP_VERSION = '8.3'
+APP_VERSION = '0.8.3'
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = Path(os.environ.get('DAYBOOK_DATA', ROOT / 'data'))
